@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets - NEVER commit credentials
+.streamlit/secrets.toml
+.streamlit/*.json
+
+# Local database (contains real student data - don't publish it)
+data/attendance.db
+
+# Registered student photos (contains real people's photos)
+images/students/*.jpg
+images/students/*.jpeg
+images/students/*.png
+!images/students/.gitkeep
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Google key file
+attendance-system-*.json
+
+# Database extra files
+data/*.db
+data/*.db-*
+
+attendance-system-*.json
+data/*.db
+data/*.db-*
+
+data/student_photos/

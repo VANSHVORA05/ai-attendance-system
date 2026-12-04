@@ -1,0 +1,11 @@
+subject_id,day,start_time,end_time
+SUB001,Monday,09:00,10:00
+SUB002,Monday,10:00,11:00
+SUB003,Monday,11:15,12:15
+SUB004,Tuesday,09:00,10:00
+SUB005,Tuesday,10:00,11:00
+SUB006,Tuesday,11:15,12:15
+SUB007,Wednesday,09:00,10:00
+SUB008,Wednesday,10:00,11:00
+SUB009,Thursday,09:00,10:00
+SUB010,Friday,09:00,10:00

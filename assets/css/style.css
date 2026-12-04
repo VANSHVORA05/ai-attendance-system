@@ -1,0 +1,191 @@
+/* SASCMA College institutional portal — compact V5 header */
+:root{--navy:#213153;--navy-dark:#17233e;--maroon:#a51f3b;--maroon-dark:#8e1932;--bg:#f5f7fa;--surface:#fff;--text:#17233e;--muted:#68748a;--border:#e1e6ee;--green:#16834b}
+*{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html,body,[data-testid="stAppViewContainer"],.main{background:var(--bg)!important;color:var(--text)!important}
+[data-testid="stHeader"]{background:transparent!important}
+#MainMenu,footer{visibility:hidden}
+.block-container{max-width:1480px!important;padding:0 2rem 3rem!important}
+h1,h2,h3,h4{color:var(--text)!important}
+p,label,[data-testid="stCaptionContainer"]{color:var(--muted)!important}
+
+/* Top institutional strip */
+.institution-strip{background:var(--navy);color:#fff;margin:0 -2rem;padding:.52rem 2rem;display:flex;gap:1.45rem;align-items:center;min-height:34px;flex-wrap:nowrap;font-size:.66rem;font-weight:650;white-space:nowrap;letter-spacing:.01em}
+.institution-strip .strip-spacer{flex:1}.institution-strip span:last-child{letter-spacing:.05em}
+
+/* Compact brand + navigation */
+.block-container [data-testid="stHorizontalBlock"]{align-items:center}
+.stImage{margin:0}
+.stButton>button{background:#fff!important;color:var(--navy)!important;border:1px solid transparent!important;border-radius:5px!important;min-height:2.25rem!important;height:2.25rem!important;padding:.2rem .45rem!important;font-weight:650!important;font-size:.70rem!important;line-height:1.1!important;box-shadow:none!important;white-space:nowrap!important}
+.stButton>button:hover{background:#f8eaed!important;color:var(--maroon)!important;border-color:#ecd2d8!important}
+.stButton>button[kind="primary"],.stFormSubmitButton>button{background:var(--maroon)!important;color:#fff!important;border-color:var(--maroon)!important}
+.stButton>button[kind="primary"]:hover,.stFormSubmitButton>button:hover{background:var(--maroon-dark)!important}
+.admin-label{text-align:center;color:var(--navy);font-size:.64rem;font-weight:800;letter-spacing:.13em;margin-bottom:.18rem}
+.admin-label+.stButton>button{border:1px solid #d8dee8!important;font-size:.66rem!important;min-height:2rem!important;height:2rem!important}
+.nav-divider{border-bottom:1px solid var(--border);margin:.25rem -2rem 1.05rem}
+
+/* Page headings */
+.page-heading{background:#fff;border:1px solid var(--border);border-left:4px solid var(--maroon);border-radius:7px;padding:1rem 1.25rem;margin:.25rem 0 1rem;box-shadow:0 1px 2px rgba(23,35,62,.03)}
+.page-heading h1{font-size:1.55rem!important;margin:.15rem 0 .25rem!important;color:var(--navy)!important}
+.page-heading p{font-size:.82rem;margin:0}
+.page-kicker{font-size:.64rem;font-weight:800;letter-spacing:.12em;color:var(--maroon)}
+
+/* Forms and controls */
+[data-baseweb="input"],[data-baseweb="select"],[data-baseweb="textarea"]{background:#fff!important;border:1px solid #cbd3df!important;border-radius:7px!important}
+[data-baseweb="input"] input,[data-baseweb="textarea"] textarea{color:var(--text)!important;background:#fff!important}
+[data-baseweb="input"]:focus-within,[data-baseweb="select"]:focus-within,[data-baseweb="textarea"]:focus-within{border-color:var(--navy)!important;box-shadow:0 0 0 1px var(--navy)!important}
+[data-testid="stDataFrame"]{background:#fff!important;border:1px solid var(--border)!important;border-radius:8px!important;overflow:hidden!important}
+[data-testid="stFileUploader"],[data-testid="stCameraInput"]{background:#fff!important;border:1px solid var(--border)!important;border-radius:9px!important}
+
+/* Dashboard */
+.erp-header{display:flex;justify-content:space-between;gap:1rem;margin:.25rem 0 1rem;padding:.35rem 0 .85rem;border-bottom:1px solid var(--border)}
+.erp-title{font-size:1.75rem;font-weight:720;color:var(--navy)}
+.erp-subtitle{margin-top:.25rem;color:var(--muted);font-size:.84rem}
+.kpi-card,.attendance-card,.status-card{background:#fff;border:1px solid var(--border);border-radius:9px;box-shadow:0 1px 3px rgba(23,35,62,.05)}
+.kpi-card{padding:1rem 1.15rem;min-height:105px;border-top:3px solid var(--navy)}
+.kpi-label,.section-kicker{font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.kpi-value{font-size:1.75rem;font-weight:750;color:var(--navy);margin-top:.3rem}.kpi-note{font-size:.73rem;color:var(--muted);margin-top:.22rem}
+.attendance-card,.status-card{padding:1.15rem 1.25rem;min-height:185px}.attendance-number{font-size:2.35rem;font-weight:750;color:var(--navy)}.attendance-number span{font-size:1.05rem;color:var(--muted)}
+.attendance-track{height:8px;background:#e8ebf0;border-radius:999px;margin:1.15rem 0 .5rem;overflow:hidden}.attendance-track>div{height:100%;background:var(--maroon);border-radius:999px}
+.attendance-meta{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}.status-row{display:flex;justify-content:space-between;padding:.72rem 0;border-bottom:1px solid #edf0f4;font-size:.79rem}.status-row strong{color:var(--navy)}
+.status-dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:.35rem}
+.activity-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:1.25rem;padding:.8rem 1rem;background:#fff;border:1px solid var(--border);border-bottom:0}.activity-row:last-of-type{border-bottom:1px solid var(--border)}
+.activity-name{font-weight:650;color:var(--navy);font-size:.86rem}.activity-sub,.activity-time{color:var(--muted);font-size:.74rem}.activity-status{font-size:.70rem;font-weight:650;padding:.28rem .55rem;border-radius:999px;border:1px solid #cfe7d9;color:var(--green);background:#eff9f3}
+.report-summary{background:#fff;border:1px solid var(--border);border-radius:8px;padding:.75rem 1rem;margin-bottom:.8rem;color:var(--muted);font-size:.8rem}.report-summary strong{color:var(--navy);font-size:1.1rem;margin-right:.25rem}.report-note{font-size:.72rem;margin-top:.4rem}
+
+/* Login */
+.login-page{min-height:calc(100vh - 2rem);padding:2.5rem 0 3.5rem}.login-heading{text-align:center;margin:.8rem 0 1.35rem}.login-heading h1{color:var(--navy)!important;font-size:1.7rem!important;margin:.35rem 0 .45rem!important}.login-heading p{font-size:.86rem;margin:0}.login-kicker{color:var(--maroon);font-size:.67rem;font-weight:750;letter-spacing:.14em}
+.login-page [data-testid="stForm"]{background:#fff;border:1px solid var(--border);border-top:4px solid var(--maroon);border-radius:11px;padding:1.9rem 2rem 2rem;box-shadow:0 8px 28px rgba(23,35,62,.09)}
+.login-page [data-testid="stImage"] img{max-height:88px;object-fit:contain}.login-page [data-testid="stFormSubmitButton"] button{min-height:3.05rem!important;font-size:.88rem!important;letter-spacing:.05em}.login-footer{text-align:center;color:#8791a2;font-size:.73rem;margin-top:1rem}
+
+@media(max-width:1250px){.institution-strip{gap:.8rem}.institution-strip span:nth-child(2){display:none}.block-container{padding:0 1rem 2rem!important}.institution-strip,.nav-divider{margin-left:-1rem;margin-right:-1rem}}
+@media(max-width:1050px){.institution-strip span:nth-child(3),.institution-strip span:nth-child(4){display:none}.stButton>button{font-size:.64rem!important}.admin-label{display:none}}
+@media(max-width:800px){.institution-strip span:last-child{display:none}.nav-divider{margin-bottom:.8rem}.login-page{padding:2rem 0 3rem}.login-page [data-testid="stForm"]{padding:1.5rem}.page-heading{padding:.9rem 1rem}}
+
+/* LOGIN SCREEN FIX */
+.login-page{
+    min-height:auto !important;
+    height:auto !important;
+    padding:0.5rem 0 1rem !important;
+}
+
+.login-page [data-testid="stImage"]{
+    margin:0 auto 0.5rem !important;
+}
+
+.login-page [data-testid="stImage"] img{
+    max-height:90px !important;
+    width:auto !important;
+    object-fit:contain !important;
+}
+
+.login-heading{
+    margin:0.3rem 0 0.8rem !important;
+}
+
+.login-heading h1{
+    margin:0.2rem 0 0.25rem !important;
+}
+
+.login-heading p{
+    margin:0 !important;
+}
+
+.login-page [data-testid="stForm"]{
+    padding:1.2rem 1.5rem 1.3rem !important;
+}
+
+.login-footer{
+    margin-top:0.6rem !important;
+}
+/* SASCMA FORM + NAVIGATION POLISH */
+
+div[data-testid="stHorizontalBlock"] button {
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    font-size: 13px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+/* Light professional form inputs */
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;
+    border: 1px solid #d5dce5 !important;
+    border-radius: 6px !important;
+}
+
+div[data-baseweb="input"] input {
+    color: #172b4d !important;
+    background-color: #ffffff !important;
+}
+
+div[data-baseweb="select"] div {
+    color: #172b4d !important;
+}
+
+/* Better form spacing */
+[data-testid="stTextInput"],
+[data-testid="stSelectbox"] {
+    margin-bottom: 8px !important;
+}
+/* ===== SASCMA NAVIGATION FIX ===== */
+
+div[data-testid="stHorizontalBlock"] button {
+    font-size: 12px !important;
+    white-space: nowrap !important;
+}
+
+div[data-testid="stHorizontalBlock"] button p {
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+
+/* ===== SASCMA FORM INPUTS ===== */
+
+div[data-testid="stTextInput"] input {
+    background: #ffffff !important;
+    color: #172b4d !important;
+    border: 1px solid #cfd6df !important;
+}
+
+div[data-testid="stTextInput"] input::placeholder {
+    color: #7b8794 !important;
+}
+
+div[data-baseweb="select"] > div {
+    background: #ffffff !important;
+    color: #172b4d !important;
+    border-color: #cfd6df !important;
+}
+
+div[data-baseweb="select"] input {
+    color: #172b4d !important;
+}
+
+div[data-baseweb="select"] span {
+    color: #172b4d !important;
+}
+/* ===== NAVBAR FINAL FIX ===== */
+
+div[data-testid="stButton"] > button {
+    min-height: 38px !important;
+    padding: 0 6px !important;
+    font-size: 12px !important;
+    white-space: nowrap !important;
+}
+
+div[data-testid="stButton"] > button p {
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    font-size: 12px !important;
+}
+
+div[data-testid="stButton"] > button[kind="secondary"] p,
+div[data-testid="stButton"] > button[kind="primary"] p {
+    letter-spacing: -0.1px !important;
+}
