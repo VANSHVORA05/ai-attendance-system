@@ -60,15 +60,26 @@ utils/              Logic kept separate from the UI
 ```bash
 pip install -r requirements.txt
 pip install face_recognition==1.3.0 --no-deps
+pip install face-recognition-models "setuptools<81"
 ```
 
-`face_recognition` is installed separately with `--no-deps` so pip does not try to build `dlib` from source. This project uses the prebuilt `dlib-bin` from `requirements.txt`.
+`face_recognition` is installed separately with `--no-deps` so pip does not try to build `dlib` from source. This project uses the prebuilt `dlib-bin` from `requirements.txt`. `setuptools<81` is needed because `face-recognition-models` imports `pkg_resources`, which newer setuptools no longer ships.
+
+On Linux (including GitHub Codespaces), OpenCV also needs system libraries:
+
+```bash
+sudo apt-get update && sudo apt-get install -y libgl1 libglib2.0-0
+```
 
 Create `.streamlit/secrets.toml` from `secrets.toml.example` and fill in the admin login and Google service account details. This file and the service account key are never committed.
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
+
+## Tested
+
+The face scan flow (capture, recognition, eligibility check, marked present with a match score) was tested end to end in GitHub Codespaces on Python 3.14. Google Sheets sync needs your own service account credentials and was not part of that test.
 
 ## Limitations
 
