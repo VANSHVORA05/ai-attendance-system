@@ -6,11 +6,15 @@ Built end to end by Vansh Vora as a BCA (AI) project.
 
 ## Screenshots
 
+**Mark Attendance:** a captured face is matched to a registered student and marked present, with the match score.
+
+![Mark Attendance](docs/screenshots/mark-attendance.png)
+
 | Dashboard (sample data) | Register Student |
 |---|---|
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Register Student](docs/screenshots/register-student.png) |
 
-<!-- Add after capturing: ![Mark Attendance](docs/screenshots/mark-attendance.png) -->
+Name and roll number in the screenshots are demo values.
 
 ## How it works
 
